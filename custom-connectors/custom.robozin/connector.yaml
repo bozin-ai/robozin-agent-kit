@@ -1,0 +1,6 @@
+id: "custom.robozin"
+title: "Robozin"
+description: "Pedir orçamentos de profissionais verificados na Robozin em nome do usuário, acompanhar propostas e gerar o link de aprovação no painel."
+include_in_prompt: true
+require_auth: true
+aliases: ["robozin.pro", "Robozin Agent API"]

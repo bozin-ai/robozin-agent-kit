@@ -1,0 +1,5 @@
+name: "robozin_quote_requests"
+title: "Pedir profissional na Robozin"
+description: "Pedir orçamento de profissional verificado na Robozin em nome do usuário, acompanhar propostas por polling e entregar o link de aprovação no painel."
+category: "Work and knowledge"
+include_in_prompt: true
