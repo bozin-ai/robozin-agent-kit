@@ -1,6 +1,6 @@
 # Robozin no Muse — pacote do conector e da skill
 
-Pacote oficial da Robozin para conectar o Muse à Robozin Agent API. Instale sempre por uma tag (ex.: `v0.1.0`), nunca pela branch principal.
+Pacote oficial da Robozin para conectar o Muse à Robozin Agent API. Instale sempre por uma tag (ex.: `v0.1.1`), nunca pela branch principal.
 Contrato: Robozin Agent API 0.2.1, OpenAPI 3.1, em `custom-connectors/custom.robozin/openapi.yml`.
 
 ## Conteúdo
@@ -21,11 +21,11 @@ O script é pequeno, sem dependências externas, sem rede além de `app.robozina
 
 ## Instalação pelo painel
 
-Depois de gerar a chave em Conexões, o painel mostra o prompt pronto. O prompt aponta para a versão fixa publicada, tag `v0.1.0`, nunca para a branch principal solta.
+Depois de gerar a chave em Conexões, o painel mostra o prompt pronto. O prompt aponta para a versão fixa publicada, tag `v0.1.1`, nunca para a branch principal solta.
 
 Prompt sugerido:
 
-> Quero conectar a Robozin aqui no Muse para pedir profissionais. O pacote do conector e da skill está no repositório da Robozin, na versão fixa v0.1.0, e o contrato é a OpenAPI 3.1 da Robozin Agent API 0.2.1. Baixe essa versão, monte o conector customizado `custom.robozin` para `app.robozinapi.com` com autenticação bearer, instale a skill de pedir profissional e abra o cartão seguro para eu colar meu token pessoal. Não peça o token no chat. Depois de conectar, valide com a leitura de conta e me diga os escopos e se o token é de teste ou de produção.
+> Quero conectar a Robozin aqui no Muse para pedir profissionais. O pacote do conector e da skill está no repositório da Robozin, na versão fixa v0.1.1, e o contrato é a OpenAPI 3.1 da Robozin Agent API 0.2.1. Baixe essa versão, monte o conector customizado `custom.robozin` para `app.robozinapi.com` com autenticação bearer, instale a skill de pedir profissional e abra o cartão seguro para eu colar meu token pessoal. Não peça o token no chat. Depois de conectar, valide com a leitura de conta e me diga os escopos e se o token é de teste ou de produção.
 
 ## Regras que o pacote preserva
 

@@ -4,7 +4,7 @@
 
 - The contract received on 2026-12-16 lives beside this doc at `~/workspace/custom-connectors/custom.robozin/openapi.yml`. All 9 endpoints are implemented in version 0.2.1. They stay untested from Muse until the test token is connected and the end to end test runs.
 
-- The hosted contract lives at `https://www.robozin.ai/agentes/openapi.yaml` and the agent index at `https://www.robozin.ai/llms.txt`. The published package version for installation prompts is tag `v0.1.0` in the Robozin repository.
+- The hosted contract lives at `https://www.robozin.ai/agentes/openapi.yaml` and the agent index at `https://www.robozin.ai/llms.txt`. The published package version for installation prompts is tag `v0.1.1` in the Robozin repository.
 
 - The helper is `~/workspace/custom-connectors/custom.robozin/bin/robozin.py`. It validates inputs locally, prints the API JSON to stdout and prints the idempotency key to stderr on create.
 

@@ -81,7 +81,7 @@ def call(method: str, path: str, *, query: dict | None = None, body: dict | None
         return 3
     opener = urllib.request.build_opener(NoRedirect())
     try:
-        with opener.open(request, timeout=30) as response:
+        with opener.open(request, timeout=90) as response:
             payload = read_json_response(response)
             if response.headers.get("Idempotent-Replayed", "").lower() == "true":
                 payload["idempotent_replayed"] = True
