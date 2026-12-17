@@ -3,6 +3,14 @@
 Pacote oficial da Robozin para conectar o Muse à Robozin Agent API. Instale sempre por uma tag (ex.: `v0.1.1`), nunca pela branch principal.
 Contrato: Robozin Agent API 0.2.1, OpenAPI 3.1, em `custom-connectors/custom.robozin/openapi.yml`.
 
+## Antes de instalar: prefira o conector MCP
+
+Desde 2026-12-17 a Robozin tem um servidor MCP remoto: `https://mcp.robozin.ai/mcp`. Se o assistente aceita conectores MCP (o Muse aceita), **não é preciso instalar este pacote**: adicione o conector com esse endereço, a pessoa faz login na Robozin e autoriza (OAuth 2.1 + PKCE, registro dinâmico de cliente). Sem chave para copiar, sem script, e as mesmas regras abaixo valem lá — o servidor manda as `instructions`.
+
+Guia para pessoas: https://www.robozin.ai/assistente-de-ia · regras para agentes: https://www.robozin.ai/llms.txt
+
+Este pacote continua valendo para quem prefere a API REST com chave pessoal.
+
 ## Conteúdo
 
 - `custom-connectors/custom.robozin/CONNECTOR.md` — como operar a API: comandos, entradas, saídas, erros e limites.
@@ -15,7 +23,7 @@ Contrato: Robozin Agent API 0.2.1, OpenAPI 3.1, em `custom-connectors/custom.rob
 
 ## Por que existe um script
 
-No Muse, a OpenAPI sozinha não vira ferramentas chamáveis. O agente precisa de um helper que monte cada requisição e anexe a credencial guardada no cofre seguro, sem o agente ver o token. Sem o script, cada Muse escreveria código ad hoc a cada pedido, o que é pior para revisão e para segurança. O caminho sem script é o servidor MCP remoto, previsto para depois do beta.
+No Muse, a OpenAPI sozinha não vira ferramentas chamáveis. O agente precisa de um helper que monte cada requisição e anexe a credencial guardada no cofre seguro, sem o agente ver o token. Sem o script, cada Muse escreveria código ad hoc a cada pedido, o que é pior para revisão e para segurança. O caminho sem script é o servidor MCP remoto, já no ar (seção acima).
 
 O script é pequeno, sem dependências externas, sem rede além de `app.robozinapi.com`, com redirecionamentos recusados e validações locais espelhando o contrato. A palavra final é sempre do servidor.
 
